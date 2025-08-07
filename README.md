@@ -1,4 +1,4 @@
-# Medi-Sync 
+# Assignment
 
 This project serves as a practical demonstration of building responsive user interfaces, integrating backend services, and managing document-based data, completed across two distinct evaluation stages using contemporary web technologies.
 
