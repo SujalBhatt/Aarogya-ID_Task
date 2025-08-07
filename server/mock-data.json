@@ -1,0 +1,122 @@
+[
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440000",
+    "fileName": "trello-contract.pdf",
+    "fileType": "Invoice",
+    "startTime": "Thu, 15 Feb 2024 15:00:39",
+    "endTime": "Thu, 15 Feb 2024 15:10:12",
+    "reviewStatus": "Completed",
+    "environment": "Dev",
+    "extractedData": {
+      "Invoice Number": "INV-1001",
+      "Date": "2025-08-01",
+      "Amount": "$1,250",
+      "Customer": "John Doe"
+    }
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440001",
+    "fileName": "bank-statement.pdf",
+    "fileType": "Statement",
+    "startTime": "Thu, 15 Feb 2024 16:00:39",
+    "endTime": "Thu, 15 Feb 2024 16:05:12",
+    "reviewStatus": "Completed",
+    "environment": "Prod",
+    "extractedData": {
+      "Account Number": "1234567890",
+      "Statement Period": "January 2024",
+      "Balance": "$5,420.50",
+      "Bank": "Chase Bank"
+    }
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440002",
+    "fileName": "receipt2.png",
+    "fileType": "Receipt",
+    "startTime": "Thu, 15 Feb 2024 17:00:39",
+    "endTime": null,
+    "reviewStatus": "Rejected",
+    "environment": "Prod",
+    "extractedData": {
+      "Receipt Number": "RCPT-0021",
+      "Date": "2025-08-03",
+      "Amount": "$65",
+      "Store": "ABC Supermarket"
+    }
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440003",
+    "fileName": "medical-report.pdf",
+    "fileType": "Medical",
+    "startTime": "Thu, 15 Feb 2024 18:00:39",
+    "endTime": null,
+    "reviewStatus": "Pending",
+    "environment": "Prod",
+    "extractedData": {
+      "Patient Name": "Alice Johnson",
+      "Doctor": "Dr. Smith",
+      "Date": "2025-08-04",
+      "Diagnosis": "Regular checkup"
+    }
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440004",
+    "fileName": "insurance-policy.pdf",
+    "fileType": "Insurance",
+    "startTime": "Thu, 15 Feb 2024 19:00:39",
+    "endTime": "Thu, 15 Feb 2024 19:15:22",
+    "reviewStatus": "Completed",
+    "environment": "Prod",
+    "extractedData": {
+      "Policy Number": "POL-2024-001",
+      "Insured": "Charlie Wilson",
+      "Coverage": "Auto Insurance",
+      "Premium": "$120/month"
+    }
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440005",
+    "fileName": "tax-form.pdf",
+    "fileType": "Tax",
+    "startTime": "Thu, 15 Feb 2024 20:00:39",
+    "endTime": null,
+    "reviewStatus": "Pending",
+    "environment": "Prod",
+    "extractedData": {
+      "Tax Year": "2023",
+      "Filer": "Diana Davis",
+      "Total Income": "$75,000",
+      "Tax Due": "$12,500"
+    }
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440006",
+    "fileName": "contract-agreement.pdf",
+    "fileType": "Contract",
+    "startTime": "Thu, 15 Feb 2024 21:00:39",
+    "endTime": null,
+    "reviewStatus": "Rejected",
+    "environment": "Prod",
+    "extractedData": {
+      "Contract Number": "CTR-2024-001",
+      "Parties": "Company A & Company B",
+      "Start Date": "2025-01-01",
+      "Value": "$50,000"
+    }
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440007",
+    "fileName": "utility-bill.pdf",
+    "fileType": "Utility",
+    "startTime": "Thu, 15 Feb 2024 22:00:39",
+    "endTime": "Thu, 15 Feb 2024 22:02:15",
+    "reviewStatus": "Completed",
+    "environment": "Prod",
+    "extractedData": {
+      "Account Number": "UTL-789456",
+      "Service": "Electricity",
+      "Billing Period": "January 2024",
+      "Amount": "$85.50"
+    }
+  }
+]
